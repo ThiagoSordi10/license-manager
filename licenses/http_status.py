@@ -1,0 +1,22 @@
+"""
+HTTP status codes for the license service.
+Replaces Django REST Framework status constants.
+"""
+
+# Success responses
+HTTP_200_OK = 200
+HTTP_201_CREATED = 201
+HTTP_204_NO_CONTENT = 204
+
+# Client error responses
+HTTP_400_BAD_REQUEST = 400
+HTTP_401_UNAUTHORIZED = 401
+HTTP_403_FORBIDDEN = 403
+HTTP_404_NOT_FOUND = 404
+HTTP_409_CONFLICT = 409
+HTTP_422_UNPROCESSABLE_ENTITY = 422
+
+# Server error responses
+HTTP_500_INTERNAL_SERVER_ERROR = 500
+HTTP_502_BAD_GATEWAY = 502
+HTTP_503_SERVICE_UNAVAILABLE = 503 
